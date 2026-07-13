@@ -1,0 +1,11 @@
+{
+  "rules_evaluated": 42,
+  "compliance_rate": 88.1,
+  "non_compliant_rules": [
+    "s3-bucket-public-read-prohibited",
+    "iam-user-mfa-enabled",
+    "restricted-ssh",
+    "encrypted-volumes",
+    "cloudtrail-multiple-region-enabled"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "findings_by_severity": {
+    "low": 4,
+    "medium": 2,
+    "high": 1
+  },
+  "boundary_findings": [
+    "UnauthorizedAccess:IAMUser/InstanceCredentialExfiltration",
+    "Recon:EC2/PortProbeUnprotectedPort"
+  ]
+}

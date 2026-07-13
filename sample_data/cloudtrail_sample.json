@@ -1,0 +1,27 @@
+{
+  "trails": [
+    {
+      "name": "org-management-trail",
+      "is_multi_region": true,
+      "is_logging": true
+    }
+  ],
+  "recent_events_sampled": 50,
+  "high_risk_events": [
+    {
+      "event_name": "CreateAccessKey",
+      "event_time": "2026-07-09T14:22:00",
+      "username": "contractor-temp"
+    },
+    {
+      "event_name": "AttachUserPolicy",
+      "event_time": "2026-07-10T09:03:00",
+      "username": "svc-deployment"
+    },
+    {
+      "event_name": "ConsoleLogin",
+      "event_time": "2026-07-11T02:47:00",
+      "username": "root"
+    }
+  ]
+}
