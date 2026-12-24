@@ -90,7 +90,7 @@ python -m pytest tests/ -v
 
 ## About
 
-Built by [Nana Akuffo](https://www.linkedin.com/in/nana-akuffo-cisa-mism-399b78101), CISA | PMP | Security+, Senior Cybersecurity & GRC leader. This tool reflects the shift from manual audit readiness work toward automated, code-driven continuous assurance.
+Built by Nana Akuffo, CISA and PMP. This tool reflects the shift from manual audit readiness work toward automated, code-driven continuous assurance.
 
 ## License
 
