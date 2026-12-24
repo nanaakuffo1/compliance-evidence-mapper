@@ -95,3 +95,17 @@ Built by [Nana Akuffo](https://www.linkedin.com/in/nana-akuffo-cisa-mism-399b781
 ## License
 
 MIT
+
+## How AI is used here
+
+AI is part of the workflow, with human accountability. AI prepares research, drafts, mappings, scripts, tests, and adversarial review. I decide scope, risk judgment, priorities, approvals, and merges. AI does not approve its own work. Operating rules are in [CLAUDE.md](CLAUDE.md) and [.claude/SECURITY-RULES.md](.claude/SECURITY-RULES.md).
+
+## Additional AWS evidence example
+
+`examples/aws/collect_aws_evidence.py` is a read-only boto3 collector for IAM, CloudTrail, GuardDuty, and S3 evidence, mapped to SOC 2 and NIST SP 800-53. A fictional output sample is in `sample-output/aws-evidence-sample.json`.
+
+## Tests
+
+```bash
+python3 -m pytest -q tests
+```

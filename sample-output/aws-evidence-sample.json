@@ -1,0 +1,17 @@
+{
+  "collected_at_utc": "2026-12-24T00:00:00+00:00",
+  "account_id": "000000000000",
+  "region": "us-east-1",
+  "iam": {
+    "account_summary": {"AccountMFAEnabled": 1, "Users": 3},
+    "users": [
+      {"user_name": "example.admin", "mfa_device_count": 1, "access_keys": []},
+      {"user_name": "example.service", "mfa_device_count": 0, "access_keys": [{"key_id_suffix": "ABCD", "status": "Active"}]}
+    ],
+    "controls": ["SOC 2 CC6.1", "NIST IA-2", "NIST IA-5"]
+  },
+  "cloudtrail": {
+    "trails": [{"name": "example-trail", "is_multi_region": true, "is_logging": true, "log_file_validation": true}],
+    "controls": ["SOC 2 CC7.2", "NIST AU-2", "NIST AU-6"]
+  }
+}
